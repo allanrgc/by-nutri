@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🥗 By-Nutri
 
-## Getting Started
+Um site moderno e responsivo desenvolvido em **Next.js** e **TailwindCSS**, criado para transmitir a filosofia de uma nutrição que vai além do prato.  
+O projeto busca destacar os serviços da nutricionista, apresentar sua filosofia e oferecer uma experiência digital clara, objetiva e acolhedora.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Tecnologias Utilizadas
+- [Next.js](https://nextjs.org/) – Framework React para aplicações modernas
+- [React](https://react.dev/) – Biblioteca JavaScript para interfaces
+- [TailwindCSS](https://tailwindcss.com/) – Estilização rápida e responsiva
+- [TypeScript](https://www.typescriptlang.org/) – Tipagem estática para maior segurança no código
+
+---
+
+## 📂 Estrutura do Projeto
+```
+by-nutri/
+│── src/
+│   ├── components/        # Componentes reutilizáveis (Navbar, Footer, Seções)
+│   ├── pages/             # Páginas principais do site (index, sobre, serviços, contato)
+│   ├── styles/            # Arquivos de estilo global
+│── public/                # Arquivos públicos (imagens, ícones, favicon)
+│── package.json           # Dependências do projeto
+│── tailwind.config.ts     # Configuração do TailwindCSS
+│── README.md              # Documentação do projeto
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 💡 Funcionalidades
+- Página inicial com apresentação da **nutricionista**  
+- Seção com a **filosofia nutricional** (nutrição sem restrições e sem culpa)  
+- Sessão de **serviços e atendimentos**  
+- Área de **contato e informações**  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 📸 Exemplo de Componente
+Trecho de código exibindo a seção de **Filosofia**:
 
-To learn more about Next.js, take a look at the following resources:
+```tsx
+<Image
+  src=""
+  alt="Foto profissional da nutricionista"
+  width={400}
+  height={500}
+  className="rounded-lg shadow-soft object-cover"
+/>
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+<h2 className="text-4xl font-bold text-cinza-escuro">
+  Nutrição que vai além do prato.
+</h2>
+<p className="text-lg text-cinza-suave/80 leading-relaxed">
+  Acredito numa abordagem nutricional sem restrições e sem culpa.
+</p>
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ▶️ Como Rodar Localmente
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com/allanrgc/by-nutri.git
+   ```
+2. Acesse a pasta:
+   ```bash
+   cd by-nutri
+   ```
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+4. Rode o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+5. Acesse em: **http://localhost:3000**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📌 Melhorias Futuras
+- Integração com CMS para conteúdo dinâmico
+- Implementação de formulário de contato funcional
+- Otimização SEO para maior alcance
+
+---
+
+## 👩‍⚕️ Sobre o Projeto
+Este projeto foi desenvolvido com carinho para destacar o trabalho da nutricionista, trazendo uma presença online profissional e acolhedora.
+
+---
+✨ Feito com Next.js + TailwindCSS
